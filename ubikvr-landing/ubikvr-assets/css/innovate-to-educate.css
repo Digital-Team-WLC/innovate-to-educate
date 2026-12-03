@@ -1,0 +1,244 @@
+#page {
+  overflow-x: clip;
+}
+
+.brand-header {
+  position: relative;
+  z-index: 2;
+  padding-block: 11px;
+}
+
+.brand-header__inner {
+  width: min(1140px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.brand-header__link {
+  display: block;
+  width: min(355px, 100%);
+  height: 57px;
+  border-radius: 6px;
+}
+
+.brand-header__logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 36%;
+}
+
+.brand-header__link:focus-visible,
+.technology-link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 5px;
+}
+
+main section[id] {
+  scroll-margin-top: 28px;
+}
+
+.elementor-7 .educate-hero .elementor-element.elementor-element-7353335 {
+  --container-widget-width: 100%;
+  width: 100%;
+  max-width: 100%;
+}
+
+.elementor-7 :is(.educate-hero, .pedagogy-section, .classroom-section, .strategy-section, .closing-section)
+  .elementor-widget-heading .elementor-heading-title {
+  text-transform: none;
+}
+
+.educate-hero h1,
+.closing-section .elementor-heading-title {
+  text-wrap: balance;
+}
+
+.elementor-7 .elementor-element.technology-strip {
+  --width: 100%;
+  --padding-top: 18px;
+  --padding-bottom: 18px;
+  --padding-left: 5px;
+  --padding-right: 5px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+/* Each icon and label share the same grid tracks across the strip. */
+.elementor-7 .technology-strip > .technology-link {
+  display: grid;
+  grid-template-rows: 44px auto;
+  align-content: start;
+  justify-items: start;
+  gap: 8px;
+  min-width: 0;
+  padding-inline: clamp(10px, 1.4vw, 21px);
+  border-inline-end: 1px solid #ffffff75;
+  color: #fff;
+  text-decoration: none;
+}
+
+.elementor-7 .technology-strip > .technology-link:last-child {
+  border-inline-end: 0;
+}
+
+.technology-link > img {
+  width: auto;
+  height: 44px;
+  max-width: 44px;
+  object-fit: contain;
+  transition: transform 160ms ease;
+}
+
+.technology-link:hover > img {
+  transform: translateY(-3px);
+}
+
+.technology-link .technology-link__title {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(0.81rem, 1.2vw, 1.08rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-transform: none;
+  text-wrap: pretty;
+}
+
+.elementor-7 .elementor-element.section-eyebrow {
+  --container-widget-width: fit-content;
+  width: fit-content;
+  max-width: 100%;
+}
+
+#ar .elementor-element.classroom-photo {
+  background-image: url("../images/ar-in-the-classroom.webp");
+}
+
+#ai .elementor-element.classroom-photo {
+  background-image: url("../images/ai-in-the-classroom.webp");
+}
+
+.elementor-7 .strategy-section .elementor-widget-heading .elementor-heading-title {
+  text-align: center;
+}
+
+.strategy-target {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(18px, 4vw, 42px);
+  width: min(100%, 690px);
+  margin: 20px auto 0;
+  padding: clamp(20px, 4vw, 38px);
+  border: 1px solid #b621595e;
+  border-radius: 20px;
+  background: linear-gradient(125deg, #321451, #2a172f 68%, #331827);
+}
+
+.strategy-target__figure {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.strategy-target__figure strong {
+  color: #ff86c7;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+}
+
+.strategy-target__figure span {
+  margin-inline-start: 0.2em;
+  font-weight: 600;
+}
+
+.strategy-target__description h3 {
+  margin: 0 0 7px;
+  color: #fff;
+  font-size: clamp(1.1rem, 2.1vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+.strategy-target__description p {
+  margin: 0;
+}
+
+.closing-section .elementor-heading-title {
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.closing-section .elementor-widget-text-editor p {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+[data-animation].animated {
+  animation-fill-mode: backwards;
+}
+
+.jkit-video-button-popup-container iframe {
+  border: 0;
+}
+
+@media (max-width: 767px) {
+  .brand-header {
+    padding-block: 8px;
+  }
+
+  .brand-header__link {
+    width: min(266px, 100%);
+    height: 43px;
+  }
+
+  .elementor-7 .elementor-element.technology-strip {
+    --padding-top: 14px;
+    --padding-bottom: 14px;
+    --padding-left: 3px;
+    --padding-right: 3px;
+  }
+
+  .elementor-7 .technology-strip > .technology-link {
+    grid-template-rows: 34px auto;
+    justify-items: center;
+    padding-inline: 8px;
+    text-align: center;
+  }
+
+  .technology-link > img {
+    height: 34px;
+    max-width: 34px;
+  }
+
+  .strategy-target {
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .elementor-7 .technology-strip > .technology-link {
+    padding-inline: 5px;
+  }
+
+  .strategy-target {
+    gap: 12px;
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .technology-link > img {
+    transition: none;
+  }
+
+  .jkit-video-popup-btn::before,
+  .jkit-video-popup-btn::after {
+    animation: none;
+  }
+}
+

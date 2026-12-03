@@ -1,0 +1,17 @@
+/* Static controls retain the template's appearance. */
+a[aria-disabled="true"] {
+  cursor: default;
+}
+
+[data-animation].animated {
+  animation-fill-mode: backwards;
+}
+
+.testimonials-track:not(.tns-slider) > :not(:first-child) {
+  display: none;
+}
+
+.jkit-video-button-popup-container iframe {
+  border: 0;
+}
+
