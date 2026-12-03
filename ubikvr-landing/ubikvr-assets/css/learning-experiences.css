@@ -90,22 +90,70 @@
 }
 
 #main-content > section[data-section-tone] {
-  background: radial-gradient(ellipse at 18% 6%, var(--section-highlight), transparent 72%), var(--section-background);
+  background: var(--section-background);
 }
 
-[data-section-tone="midnight"] {
-  --section-background: #17243b;
-  --section-highlight: #293956;
+[data-section-tone="dark"] {
+  --section-background:
+    radial-gradient(ellipse at 5% 1%, #b8184445, transparent 50%),
+    radial-gradient(ellipse at 94% 79%, #b8184445, transparent 43%),
+    radial-gradient(ellipse at 39% 95%, #b8184445, transparent 37%),
+    radial-gradient(ellipse at 68% 39%, #2d11574d, transparent 57%),
+    #161326;
 }
 
-[data-section-tone="plum"] {
-  --section-background: #311a35;
-  --section-highlight: #4b2847;
+[data-section-tone="raspberry"] {
+  --learning-ink: #fff1fb;
+  --learning-muted: #f7eaf6;
+  --learning-accent: #ffc5e6;
+  --learning-panel: #39182b;
+  --learning-border: color-mix(in srgb, var(--learning-accent) 23%, transparent);
+  --raspberry-tint: color-mix(in srgb, var(--learning-accent) 9%, var(--learning-panel));
+  --raspberry-highlight: color-mix(in srgb, var(--learning-accent) 17%, var(--learning-panel));
+  --section-background:
+    radial-gradient(ellipse at var(--raspberry-focus, 100% 10%),
+      color-mix(in srgb, #b81844 var(--raspberry-strength, 48%), #471b39), transparent 75%),
+    #471b39;
 }
 
-[data-section-tone="violet"] {
-  --section-background: #251b3f;
-  --section-highlight: #3f2d57;
+#combined-learning {
+  --raspberry-focus: 85% 100%;
+  --raspberry-strength: 62%;
+}
+
+#digital-strategy {
+  --raspberry-focus: 94% 80%;
+  --raspberry-strength: 49%;
+}
+
+/* The section gradients replace the template's positioned glow layers. */
+#main-content :is(.elementor-element-36f3442, .elementor-element-cddeaf7, .elementor-element-a86a062, .elementor-element-0f5775c)
+  > .elementor-widget-container {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+[data-section-tone="raspberry"] :is(.classroom-note, .video-gallery, .learning-step__card) {
+  background: var(--learning-panel);
+}
+
+[data-section-tone="raspberry"] :is(.video-gallery__screen, .video-placeholder__icon, .ar-model-link,
+  .learning-step__tool, .learning-step__methods li, .learning-step__number) {
+  background: var(--raspberry-tint);
+  color: var(--learning-accent);
+}
+
+[data-section-tone="raspberry"] .video-placeholder {
+  background: radial-gradient(ellipse at 50% 48%, var(--raspberry-highlight), var(--raspberry-tint));
+  color: var(--learning-accent);
+}
+
+[data-section-tone="raspberry"] :is(.sequence-summary, .strategy-target) {
+  background: linear-gradient(125deg, var(--raspberry-highlight), var(--learning-panel));
+}
+
+[data-section-tone="raspberry"] :is(.sequence-summary h3, .strategy-target__figure strong) {
+  color: var(--learning-accent);
 }
 
 .learning-shell {
@@ -196,7 +244,6 @@
 
 .technology-explained {
   border-block-start: 1px solid var(--learning-border);
-  background: radial-gradient(ellipse at 85% 5%, #332046, transparent 58%), #1a1528;
 }
 
 .explainer-grid {
@@ -1251,7 +1298,7 @@ body:has(.learning-dialog[open]) {
 }
 
 @media (max-width: 640px) {
-  .elementor-7 .elementor-element.technology-strip--definitions {
+  #welcome .technology-strip--definitions {
     --padding-top: 5px;
     --padding-bottom: 5px;
     --padding-left: 10px;
